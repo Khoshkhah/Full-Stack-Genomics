@@ -1,0 +1,11 @@
+name: full_stack_genomics_env
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.8
+  - snakemake
+  - bwa
+  - samtools
+  - bcftools

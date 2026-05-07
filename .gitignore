@@ -1,0 +1,24 @@
+# Snakemake internal cache
+.snakemake/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# BWA Index files (Generated)
+data/*.amb
+data/*.ann
+data/*.bwt
+data/*.pac
+data/*.sa
+
+# Samtools Index files (Generated)
+*.fai
+results/*.bai
+
+# Raw Simulated Data (Generated)
+data/reads.fastq
+
+# Intermediate Results (Optional: keep if you want to show them on GitHub)
+# results/aligned.sam
+# results/aligned_sorted.bam
